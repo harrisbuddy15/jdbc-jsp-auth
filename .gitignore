@@ -1,0 +1,9 @@
+# Compiled Java classes (recompile from sources in WEB-INF/classes)
+*.class
+
+# Redundant archive of this project
+*.zip
+
+# OS
+.DS_Store
+WEB-INF/.DS_Store
